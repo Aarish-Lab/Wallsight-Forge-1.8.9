@@ -13,6 +13,7 @@ public class WallSightGui extends GuiScreen {
 
     @Override
     public void initGui() {
+        buttonList.clear();
         controls.clear();
         int x = width / 2 - 100;
         int y = height / 4;

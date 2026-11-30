@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "wallsight",
+    "name": "WallsSight-1.8.9-v1.0",
+    "description": "Client-side visual entity and container highlighting for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Dark_Venice"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

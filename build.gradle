@@ -13,7 +13,7 @@ apply plugin: 'net.minecraftforge.gradle.forge'
 
 version = '1.0.0'
 group = 'com.darkvenice.wallsight'
-archivesBaseName = 'WallsSight-1.8.9-v1.0'
+archivesBaseName = 'Wallsight-1.8.9-forge'
 
 sourceCompatibility = 1.8
 targetCompatibility = 1.8
@@ -37,10 +37,11 @@ processResources {
 }
 
 jar {
+    archiveName = 'Wallsight-1.8.9-forge.jar'
     manifest {
         attributes(
             'FMLCorePluginContainsFMLMod': 'false',
-            'Implementation-Title': 'WallsSight',
+            'Implementation-Title': 'Wallsight-1.8.9-forge',
             'Implementation-Version': project.version
         )
     }

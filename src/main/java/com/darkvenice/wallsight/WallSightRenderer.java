@@ -2,7 +2,7 @@ package com.darkvenice.wallsight;
 
 import com.darkvenice.wallsight.config.WallSightConfig;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.RenderManager;
+import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.monster.EntityMob;
 import net.minecraft.entity.player.EntityPlayer;
